@@ -1,0 +1,10 @@
+services:
+  filegator:
+    image: filegator/filegator:v7.16.9-multiarch
+    container_name: tnas-filegator-extra
+    restart: unless-stopped
+    ports:
+      - "35569:8080"
+    volumes:
+      - ./repository:/var/www/filegator/repository
+      - ./private:/var/www/filegator/private
